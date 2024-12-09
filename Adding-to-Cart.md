@@ -1,0 +1,2 @@
+![image](https://github.com/user-attachments/assets/a8bc8392-4585-4d5f-8f0c-498e4a3d98db)
+Add to cart page just allows you to add a shoe to the cart that you would like after clicking the add shoe button the inputs are cleared allowing you to add multiple items
