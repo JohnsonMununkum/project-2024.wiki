@@ -1,0 +1,2 @@
+![image](https://github.com/user-attachments/assets/ade70fc8-5941-445b-ac32-62a7cd7e30da)
+This page just tells you what the brand is about and there is also a link at the bottom of the page where you can view our instagram
