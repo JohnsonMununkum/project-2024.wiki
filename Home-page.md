@@ -1,0 +1,2 @@
+![image](https://github.com/user-attachments/assets/73b4c603-f0f1-4cfc-aef4-ff511ff8f722)
+After successfully logging in you will be directed to the home page where you see the shoes that we are sourcing, clicking the JA Plugs in the middle of the navBar will also navigate you to this page
